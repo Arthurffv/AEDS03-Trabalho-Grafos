@@ -1,5 +1,8 @@
+import ListaAdjacencias
+import MatrizAdjacencias
 from ListaAdjacencias import ListaAdjacencias
 from MatrizAdjacencias import MatrizAdjacencias
+
 
 def Obter_custo(Terreno):
     if Terreno == 'G': return 1
@@ -8,7 +11,6 @@ def Obter_custo(Terreno):
     elif Terreno == 'I': return 0
     elif Terreno == 'F': return 0
     else: return 1
-
 
 def Ler_Mapa(nomeArquivo):
     arquivo = open(nomeArquivo, 'r')
